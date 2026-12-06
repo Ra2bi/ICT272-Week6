@@ -1,6 +1,8 @@
+
 * {
     box-sizing: border-box;
 }
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -8,31 +10,38 @@ body {
     color: #243247;
     line-height: 1.6;
 }
+
 header {
     background-color: #17365d;
     color: white;
     text-align: center;
     padding: 35px 20px;
 }
+
 header h1 {
     margin: 0;
 }
+
 nav {
     margin-top: 20px;
 }
+
 nav a {
     color: white;
     margin: 0 12px;
     text-decoration: none;
 }
+
 nav a:hover, nav a:focus {
     text-decoration: underline;
 }
+
 main {
     max-width: 850px;
     margin: 30px auto;
     padding: 0 20px;
 }
+
 section {
     background-color: white;
     padding: 20px 25px;
@@ -40,7 +49,33 @@ section {
     border-radius: 8px;
     border-left: 4px solid #17365d;
 }
+
 h2 {
     margin-top: 0;
     color: #17365d;
+}
+
+/* Contact section styling - Task 5 */
+
+#contact {
+    background-color: #ffffff;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 10px;
+    text-align: center;
+    border-left: 5px solid #17365d;
+}
+
+#contact a {
+    display: inline-block;
+    background-color: #17365d;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+#contact a:hover,
+#contact a:focus {
+    background-color: #2980b9;
 }
